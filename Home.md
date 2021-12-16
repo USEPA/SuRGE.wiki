@@ -1,3 +1,0 @@
-Welcome to the NRS wiki!
-
-The simulated methane (CH4) emission rates were parameterized using data from a survey of methane emission rates from reservoirs in Ohio.  32 reservoirs were sampled in 2016.  One of the reservoirs was resampled twice in 2017, for a total of 34 observations.  The mean, standard deviation, and standard error of the measured emission rates was 6.5, 5.84, and 1.0 mg CH4 m-2 h-1, respectively.  
