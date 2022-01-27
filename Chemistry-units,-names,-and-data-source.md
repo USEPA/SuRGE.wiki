@@ -75,7 +75,7 @@ tp | ug_p_l | colorometric
 op | ug_p_l | colorometric
 doc | mg_c_l | combustion, IR detection
 toc | mg_c_l | combustion, IR detection
-fluoride | mg_l | ion chromotography
+f | mg_l | ion chromotography
 cl | mg_l | ion chromotography
 br | mg_l | ion chromotography
 so4 | mg_l | ion chromotography
