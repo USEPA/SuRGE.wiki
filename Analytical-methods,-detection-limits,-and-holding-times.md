@@ -50,9 +50,9 @@ TP | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Ana
 TN | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis 10-107-04-3-P. G-GWERD-SOP-1151-0 | All | 0.021 mg/L |	Acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
 TOC | 40mL glass VOA vials with a Teflon-lined septum cap to prevent carbon contamination. | Determination of Various Fraction of Carbon in Aqueous Samples Using Shimadzu TOC-VCSH analyzer.  K-GCRD-SOP-1165-0. | All | 0.043 mg/L | Not filtered, not acidified. Stored @ 4oC up to 7 days | ADA |
 DOC | 40mL glass VOA vials with a Teflon-lined septum cap to prevent carbon contamination. | Determination of Various Fraction of Carbon in Aqueous Samples Using Shimadzu TOC-VCSH analyzer.  K-GCRD-SOP-1165-0. | All | 0.043 mg/L | Filtered, not acidified. Stored @ 4oC up to 7 days | ADA |
-Br | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.041 mg/L MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
-Cl | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.026 mg/L| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
-SO4-2 | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.151 mg/L| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
-F | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 |	0.014 mg/L| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
+Br | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.041 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
+Cl | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.026 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
+SO4-2 | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.151 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
+F | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 |	0.014 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
 
 		
