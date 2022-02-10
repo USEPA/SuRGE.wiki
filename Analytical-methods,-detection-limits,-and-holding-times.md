@@ -1,4 +1,3 @@
-As of 2/3/2022 the table is missing information for anion analysis at AWBERC.  This will be added when available.
 
 
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
