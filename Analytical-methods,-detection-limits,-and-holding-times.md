@@ -53,5 +53,8 @@ Br | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using t
 Cl | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.026 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
 SO4-2 | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 | 0.151 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
 F | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using the Dionex ICS-2100, G-GWERD-SOP-3329-0 | 2021 |	0.014 mg/L<br />MDL determination on 7/16/2021| Filtered not acidified. Stored @ 4oC up to 28 days |	ADA |
-
+Br | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.02 mg/L<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
+Cl | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.03 mg/L<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
+SO4-2 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.025 mg/L<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
+F | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.005 mg/L<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
 		
