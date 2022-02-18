@@ -8,8 +8,7 @@ Analyte detection limits (dl) are assessed annually by each lab.  Detection limi
 Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories.  See Wiki page [Chemistry units, names, and data sources](https://github.com/USEPA/SuRGE/wiki/Chemistry-units,-names,-and-data-source) for the official list of analyte names and units to be used in the SuRGE data objects.
 
 
-## Tables
-**ADA**
+## ADA Table
 
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|
@@ -24,7 +23,7 @@ op | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using t
 
 
 
-**CIN**
+## CIN Table
 
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|
