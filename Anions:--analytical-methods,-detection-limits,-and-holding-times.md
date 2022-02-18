@@ -1,7 +1,11 @@
+## Background
 Dissolved anions were added to SuRGE in 2020.  Samples collected by ADA were analyzed in ADA, all others were analyzed at CIN.  The anion analysis (ion chromatography) provides quantification of bromide (br), chloride (cl), sulfate (so4), nitrite(no2), nitrate (no3), and phosphorus (op).  no2, no3, and op are also measured via colorometric methods which have a lower detection limit that ion chromatography.  no2, no3, and op are documented below, but will only be incorporated in the SuRGE chemistry data file if the colorometric data are not available or somehow compromised.
 
+## Detection Limits
 Analyte detection limits (dl) are assessed annually by each lab.  Detection limits may differ by lab and year of analysis.  Separate tables are provided below for ADA and CIN. 
 
+## Analyte Names and Units
+Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories.  See Wiki page `Chemistry units, names, and data sources` for the official list of analyte names and units to be used in the SuRGE data objects.
 
 **ADA**
 
