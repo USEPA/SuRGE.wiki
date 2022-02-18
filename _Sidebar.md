@@ -7,7 +7,6 @@
 * [Anions: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Anions:--analytical-methods,-detection-limits,-and-holding-times)
 * [Metals: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Metals:-analytical-methods,-detection-limits,-and-holding-times)
 * [Nutrients: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Nutrients:-analytical-methods,-detection-limits,-and-holding-times)
-* [Nutrients: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Nutrients:-analytical-methods,-detection-limits,-and-holding-times)
 * [Organic Carbon: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Organic-Carbon:-analytical-methods,-detection-limits,-and-holding-times)
 * [Pigments: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Pigments:-analytical-methods,-detection-limits,-and-holding-times)
 
