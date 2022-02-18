@@ -100,6 +100,7 @@ sn | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 sr | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 s | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 v | mg_l | Inductively Coupled Plasma-Mass Spectrometry
+zn | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 microcystin | ? | ELISA
 phycocyanin | ? | spectroscopy
 chla | ug_l | spectroscopy
