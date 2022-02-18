@@ -5,7 +5,7 @@ Dissolved anions were added to SuRGE in 2020.  Samples collected by ADA were ana
 Analyte detection limits (dl) are assessed annually by each lab.  Detection limits may differ by lab and year of analysis.  Separate tables are provided below for ADA and CIN. 
 
 ## Analyte Names and Units
-Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories.  See Wiki page `Chemistry units, names, and data sources` for the official list of analyte names and units to be used in the SuRGE data objects.
+Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories.  See Wiki page [Chemistry units, names, and data sources](https://github.com/USEPA/SuRGE/wiki/Chemistry-units,-names,-and-data-source) for the official list of analyte names and units to be used in the SuRGE data objects.
 
 
 ## Tables
