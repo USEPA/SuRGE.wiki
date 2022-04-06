@@ -19,3 +19,4 @@
 * [lake_id, site_id, and sample_depth formats](https://github.com/USEPA/SuRGE/wiki/lake_id,-site_id,-and-sample_depth-formats)
 
 **Miscelaneous**
+* [Lake Reports](https://github.com/USEPA/SuRGE/wiki/Lake-Reports)
