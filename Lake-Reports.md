@@ -1,4 +1,4 @@
-Below is a list of lakes that require a report.  Please edit the wiki page and use the `- [ ]` and `- [x]` syntax to update the task list when each lake is completed.
+Below is a list of lakes that require a report.  Data is listed as lake_id, lake_name, ecoregion, and Index Site site_id.  Please edit the wiki page and use the `- [ ]` and `- [x]` syntax to update the task list when each lake is completed.
 
  CINCINNATI LAKES
 - [ ] 233, Lake Redstone, UMW, 18
