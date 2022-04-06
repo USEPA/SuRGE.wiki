@@ -1,10 +1,10 @@
-Below is a list of lakes that require a report.  Please check the task box when each lake is completed.
+Below is a list of lakes that require a report.  Please edit the wiki page and use the `- [ ]` and `- [x]` syntax to update the task list when each lake is completed.
 
  CINCINNATI LAKES
-- [ ] 233, Lake Redstone, UMW
-- [ ]  236, Lake Meyer, UMW
-- [ ] 75, Freeman Lake, NPL
-- [ ] 155, Lake Minatare, SPL
+- [ ] 233, Lake Redstone, UMW, 18
+- [ ] 236, Lake Meyer, UMW, 7
+- [ ] 75, Freeman Lake, NPL, 8
+- [ ] 155, Lake Minatare, SPL, 25
 - [ ] 83, Monroe Lake, SAP
 - [ ] 101, Hammertown Lake, SAP
 - [ ] 204, Beaver Creek Upground Reservoir, TPL
