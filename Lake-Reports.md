@@ -2,6 +2,8 @@ Below is a list of lakes that require a report.  Data is listed as lake_id, lake
 
  CINCINNATI LAKES
 - [ ] 233, Lake Redstone, UMW, 18
+  - [ ] remove turbidity, field crew noted problem with sensor
+  - [ ] update text
 - [ ] 236, Lake Meyer, UMW, 7
 - [ ] 75, Freeman Lake, NPL, 8
 - [ ] 155, Lake Minatare, SPL, 25
