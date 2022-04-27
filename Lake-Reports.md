@@ -2,8 +2,6 @@ Below is a list of lakes that require a report.  Data is listed as lake_id, lake
 
  CINCINNATI LAKES
 - [ ] 233, Lake Redstone, UMW, 18
-  - [ ] remove turbidity, field crew noted problem with sensor
-  - [ ] update text
 - [ ] 236, Lake Meyer, UMW, 7
 - [ ] 75, Freeman Lake, NPL, 8
 - [ ] 155, Lake Minatare, SPL, 25
@@ -23,7 +21,7 @@ ADA LAKES
   
 USGS LAKES
 - [ ] 317, Lake Greenhaven, XER, 18
- 
+- [ ] , Upper San Leandro, XER, 13
   
 RTP LAKES
 - [ ] 082, Lake Montclair, SAP, 11
