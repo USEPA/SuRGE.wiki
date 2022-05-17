@@ -21,7 +21,7 @@ ADA LAKES
   
 USGS LAKES
 - [x] 317, Lake Greenhaven, XER, 18
-- [ ] 291, Upper San Leandro, XER, 13
+- [x] 291, Upper San Leandro, XER, 13
   
 RTP LAKES
 - [x] 082, Lake Montclair, SAP, 11
