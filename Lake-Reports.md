@@ -24,7 +24,7 @@ USGS LAKES
 - [x] 291, Upper San Leandro, XER, 13
   
 RTP LAKES
-- [ ] 082, Lake Montclair, SAP, 11
+- [x] 082, Lake Montclair, SAP, 11
 - [ ] 016, Jolly Pond, CPL, 8
 - [ ] 138, Suck Creek, SAP, 11
 - [ ] 098, Big Mirror Lake, 11
