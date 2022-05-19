@@ -15,7 +15,7 @@ Below is a list of lakes that require a report.  Data is listed as lake_id, lake
   
   
 ADA LAKES
-- [ ] 147, Lake Jean Neustadt, SPL, 1
+- [x] 147, Lake Jean Neustadt, SPL, 1
 - [ ] 167, Lake Overholser, SPL, 6
   
   
