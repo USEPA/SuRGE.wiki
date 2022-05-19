@@ -28,5 +28,5 @@ RTP LAKES
 - [ ] 016, Jolly Pond, CPL, 8
 - [ ] 138, Suck Creek, SAP, 11
 - [ ] 098, Big Mirror Lake, 11
-- [ ] 102, Atagahi Lake, 3
+- [x] 102, Atagahi Lake, 3
 - [x] 119, Beaver Pond, 4
