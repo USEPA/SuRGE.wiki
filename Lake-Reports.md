@@ -26,7 +26,7 @@ USGS LAKES
 RTP LAKES
 - [x] 082, Lake Montclair, SAP, 11
 - [x] 016, Jolly Pond, CPL, 8
-- [ ] 138, Suck Creek, SAP, 11
+- [x] 138, Suck Creek, SAP, 11
 - [x] 098, Big Mirror Lake, 11
 - [x] 102, Atagahi Lake, 3
 - [x] 119, Beaver Pond, 4
