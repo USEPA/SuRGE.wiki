@@ -1,17 +1,17 @@
 Below is a list of lakes that require a report.  Data is listed as lake_id, lake_name, ecoregion, and Index Site site_id.  A draft report has been prepared for each lake and sent to collaborators for comment.  Comments, including suggested revisions to text, can be found in the .docx files in SuRGE/rProjects/Jake/SuRGE/scripts/lakeReports/...  Please update the reports based on the comments.  As of 5/17/2022, comments are available for the ADA, RTP, and USGS lakes.  Please edit the wiki page and use the `- [ ]` and `- [x]` syntax to update the task list when each lake has been updated.
 
  CINCINNATI LAKES
-- [ ] 233, Lake Redstone, UMW, 18
-- [ ] 236, Lake Meyer, UMW, 7
-- [ ] 75, Freeman Lake, NPL, 8
-- [ ] 155, Lake Minatare, SPL, 25
-- [ ] 83, Monroe Lake, SAP, 18
-- [ ] 101, Hammertown Lake, SAP, 15
-- [ ] 204, Beaver Creek Upground Reservoir, TPL, 3
-- [ ] 205, Rosser Park Lake, TPL, 7
-- [ ] 235, Sylvan Lake, UMW, 3
-- [ ] 210, Lake Dalecarlia, TPL, 5
-- [ ] 209, Otter Lake, TPL, 14
+- [x] 233, Lake Redstone, UMW, 18
+- [x] 236, Lake Meyer, UMW, 7
+- [x] 75, Freeman Lake, NPL, 8
+- [x] 155, Lake Minatare, SPL, 25
+- [x] 83, Monroe Lake, SAP, 18
+- [x] 101, Hammertown Lake, SAP, 15
+- [x] 204, Beaver Creek Upground Reservoir, TPL, 3
+- [x] 205, Rosser Park Lake, TPL, 7
+- [x] 235, Sylvan Lake, UMW, 3
+- [x] 210, Lake Dalecarlia, TPL, 5
+- [x] 209, Otter Lake, TPL, 14
   
   
 ADA LAKES
