@@ -1,10 +1,10 @@
 **detection limits**
 
-Measured concentrations that exceed the method detection limit (MDL) will not be flagged (see xx_flag below).  This includes values that are above the MDL, but below the quantitation limit (QL).
+Measured concentrations that are below the method detection limit (MDL) will be flagged as "ND" and reported as the value of the MDL.  Values that exceed the method detection limit (MDL) but are less than the reporting limit (RL) will be flagged as "L".  Procedures vary across labs for defining a RL.  We assume equivalency between the terms "quantification limit" and "reporting limit".  If neither value is reported by the lab, we assume the RL is equal to the lowest non-zero standard in the standard curve.
 
-**xx_flag**
+**flags and duplicates**
 
-Each chemistry analyte will have a xx_flag field (i.e., no2_qual) with a value of "" or "<".  A value of "<" indicates the measurement was below the method detection limit.  In cases where one duplicate was below the detection limit, but the other was above, the aggregated value will have a xx_flag value of "" (see issue #12).
+In cases where duplicates have different flags, the aggregated value will have the flag associated with the higher concentration sample.  For example, one duplicate is flagged ND and the other L, the aggregated value is flagged L (see issue #12).
 
 **xx_qual**
 
