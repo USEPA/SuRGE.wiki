@@ -92,10 +92,12 @@ k | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 li | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 mg | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 mn | mg_l | Inductively Coupled Plasma-Mass Spectrometry
+na | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 ni | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 pb | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 p | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 sb | mg_l | Inductively Coupled Plasma-Mass Spectrometry
+si | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 sn | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 sr | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 s | mg_l | Inductively Coupled Plasma-Mass Spectrometry
