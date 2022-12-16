@@ -1,14 +1,14 @@
-**detection limits**
+Every analyte will have an `analyte_flag` column (e.g. `no3_flag`).  This column can be populated with zero or several flags reflecting different issues. Multiple flags will be separated by a space.
 
-Measured concentrations that are below the method detection limit (MDL) will be flagged as "ND" and reported as the value of the MDL.  Values that exceed the method detection limit (MDL) but are less than the reporting limit (RL) will be flagged as "L".  Procedures vary across labs for defining a RL.  We assume equivalency between the terms "quantification limit" and "reporting limit".  If neither value is reported by the lab, we assume the RL is equal to the lowest non-zero standard in the standard curve.  Flags will be reported in analyte specific `analyte_flag` columns.
+**DETECTION LIMITS**
 
-**flags and duplicates**
+* **ND**:  Measured concentrations that are below the method detection limit (MDL) will be flagged as "ND" and reported as the value of the MDL.  
+* **L**:  Values that exceed the method detection limit (MDL) but are less than the reporting limit (RL) will be flagged as "L".  Procedures vary across labs for defining a RL.  We assume equivalency between the terms "quantification limit" and "reporting limit".  If neither value is reported by the lab, we assume the RL is equal to the lowest non-zero standard in the standard curve.  Flags will be reported in analyte specific `analyte_flag` columns.
 
-In cases where duplicates have different flags, the aggregated value will have the flag associated with the higher concentration sample.  For example, one duplicate is flagged "ND" and the other "L", the aggregated value is flagged "L" (see issue #12).
 
-**analyte_qual**
+**HOLDING TIME**
 
-The `analyte_qual` field is used to indicate when sample holding times have been violated (see holding times below).  This field is class "character" with values of "H" or NA indicating that holding times were or were not violated, respectively.  Groups of analytes that are analyzed simultaneously may have a single `analyte_qual` field, rather than separate fields for each analyte.  For example, 21 metal analytes are measured simultaneously via ICP.  We can use a single `metals_qual` field for all metal analytes.  This field will be collapsed into the `analyte_flag` column.  If the `analyte_qual` column is NA, then no value will be added to `analyte_flag`.  If `analyte_qual` == "H", then "H" is added to `analyte_flag`.
+* **H**:  Holding time violations will be flagged with a H.  The `analyte_flag` field is used to indicate when sample holding times have been violated (see holding times below).  
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -109,11 +109,22 @@ sr | 60
 s | 60
 v | 60
 microcystin | 360
-phycocyanin | 60
-chla | 60
+
 
 
 
 </body>
 
 </html>
+
+**SHIPPING**  
+
+* **S**:  Samples that were compromised during shipping (e.g. were warm when received) will be flagged with an S.
+
+**COMMENTS**
+
+* **Q**:  A Q flag indicates the presence of a comment associated with the sample.  See the corresponding notes column for details.
+
+**FLAGS AND DUPLCATES**
+
+* In cases where duplicates have different flags, the aggregated value will have the flag associated with the higher concentration sample.  For example, one duplicate is flagged "ND" and the other "L", the aggregated value is flagged "L" (see issue #12).
