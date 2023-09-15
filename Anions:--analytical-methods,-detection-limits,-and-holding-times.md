@@ -1,8 +1,8 @@
 ## Background
-Dissolved anions were added to SuRGE in 2020.  Samples collected by ADA were analyzed in ADA, all others were analyzed at CIN.  The anion analysis (ion chromatography) provides quantification of bromide (br), chloride (cl), sulfate (so4), nitrite(no2), nitrate (no3), and phosphorus (op).  no2, no3, and op are also measured via colorometric methods which have a lower detection limit that ion chromatography.  no2, no3, and op are documented below, but will only be incorporated in the SuRGE chemistry data file if the colorometric data are not available or somehow compromised.
+Dissolved anions were added to SuRGE in 2020.  Samples collected by ADA were analyzed in ADA, all others were analyzed at CIN.  2020 and 2021 IC analysis in CIN was performed by Kit Daniels, 2022 and 2023 were analyzed by TTEB.  The two CIN labs have different detection limits.  The anion analysis (ion chromatography) provides quantification of bromide (br), chloride (cl), sulfate (so4), nitrite(no2), nitrate (no3), and phosphorus (op).  no2, no3, and op are also measured via colorometric methods which have a lower detection limit that ion chromatography.  no2, no3, and op are documented below, but will only be incorporated in the SuRGE chemistry data file if the colorometric data are not available or somehow compromised.
 
 ## Detection Limits
-Analyte detection limits (dl) are assessed annually by each lab.  Detection limits may differ by lab and year of analysis.  Separate tables are provided below for ADA and CIN. 
+Analyte detection limits (dl) are assessed annually by each lab.  Detection limits may differ by lab and year of analysis.  Separate tables are provided below for ADA, CIN-Daniels, and CIN-TTEB. 
 
 ## Analyte Names and Units
 Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories.  See Wiki page [Chemistry units, names, and data sources](https://github.com/USEPA/SuRGE/wiki/Chemistry-units,-names,-and-data-source) for the official list of analyte names and units to be used in the SuRGE data objects.
@@ -23,14 +23,27 @@ op | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using t
 
 
 
-## CIN Table
+## CIN-Daniels Table
 
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|
-br | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.02 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
-cl | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.03 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
-so4 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.025 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
-f | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.005 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN |
-no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days | CIN |		
-no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 4 ug_n_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days | CIN |	
-op | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days | CIN |	
+br | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.02 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
+cl | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.03 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
+so4 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.025 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
+f | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.005 mg_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
+no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |		
+no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 4 ug_n_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |	
+op | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |	
+
+
+## CIN-TTEB Table
+
+Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
+---|---|---|---|---|---|---|
+br | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.008 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB |
+cl | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.03 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB|
+so4 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.05 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB |
+f | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.007 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB |
+no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 5 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |		
+no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 6 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |	
+op | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 11 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |	
