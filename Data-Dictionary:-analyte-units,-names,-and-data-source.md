@@ -66,6 +66,14 @@ td
 
 analyte | units | data source
 -- | -- | --
+site_depth | m | field measurement
+ch4_diffusion_best | mg ch4 m-2 h-1 | Floating chamber, best fitting model
+ch4_ebullition | mg ch4 m-2 h-1 | inverted funnel
+ch4_total | mg ch4 m-2 h-1 | diffusion + ebullition
+co2_diffusion_best | mg co2 m-2 h-1 | Floating chamber, best fitting model
+co2_ebullition | mg co2 m-2 h-1 | inverted funnel
+co2_total | mg co2 m-2 h-1 | diffusion + ebullition
+n2o_ebullition |mg n2o m-2 h-1 | inverted funnel
 nh4 | ug_n_l | colorometric
 no2_3 | ug_n_l | colorometric
 no3 | ug_n_l | colorometric
