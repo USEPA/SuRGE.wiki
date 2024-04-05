@@ -104,10 +104,10 @@ s | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 v | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 zn | mg_l | Inductively Coupled Plasma-Mass Spectrometry
 microcystin | ? | ELISA
-phycocyanin | ? | spectroscopy
-chla | ug_l | spectroscopy
-
-
+phycocyanin_lab | ug_l | fluorescence of phosphate buffer extraction
+chla_lab | ug_l | fluorescence of acetone extraction
+phycocyanin_sonde | ug_l | in situ fluorescence
+chla_sonde | ug_l | in situ fluorescence
 
 </body>
 
