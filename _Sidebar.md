@@ -9,6 +9,7 @@
 * [Nutrients: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Nutrients:-analytical-methods,-detection-limits,-and-holding-times)
 * [Organic Carbon: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Organic-Carbon:-analytical-methods,-detection-limits,-and-holding-times)
 * [Pigments: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Pigments:-analytical-methods,-detection-limits,-and-holding-times)
+* [Water isotopes: methods and results] (https://github.com/USEPA/SuRGE/wiki/Water-Isotopes-Analysis)
 
 
 **Scripts and Conventions**
