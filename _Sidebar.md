@@ -9,7 +9,7 @@
 * [Nutrients: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Nutrients:-analytical-methods,-detection-limits,-and-holding-times)
 * [Organic Carbon: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Organic-Carbon:-analytical-methods,-detection-limits,-and-holding-times)
 * [Pigments: analytical methods, detection limits, and holding times](https://github.com/USEPA/SuRGE/wiki/Pigments:-analytical-methods,-detection-limits,-and-holding-times)
-* [Water Isotopes Analysis] (https://github.com/USEPA/SuRGE/wiki/Water-Isotopes-Analysis)
+* [Water-Isotopes-Analysis] (https://github.com/USEPA/SuRGE/wiki/Water-Isotopes-Analysis)
 * [Diffusive GHG Flux Calculations](https://github.com/USEPA/SuRGE/wiki/Diffusive-GHG-Flux-Calculations)
 
 
