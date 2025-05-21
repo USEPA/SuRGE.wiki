@@ -37,7 +37,7 @@ op | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL det
 
 
 ## CIN-TTEB Table
-Minimum detection limits are taken from first row of data reports. Reporting limits provided by David Griffith [9/22/2022 e-mail]
+Minimum detection limits are taken from first row of data reports. Reporting limits are assumed to be equal to lowest standard and were provided by David Griffith [9/22/2022 e-mail]. These can also be extracted from some of the raw data files that include standard curves. I noted some minor deviations from the nominal reporting limits provided by David's e-mail and those in the data files, but the nominal values are very close and will be used in this project.
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Reporting Limit | Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|---|
 br | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.008 mg_l | 0.05 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |
