@@ -38,12 +38,12 @@ op | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL det
 
 ## CIN-TTEB Table
 
-Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
----|---|---|---|---|---|---|
-br | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.008 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB |
-cl | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.03 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB|
-so4 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.05 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB |
-f | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.007 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-TTEB |
-no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 5 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |		
-no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 6 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |	
-op | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 11 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |	
+Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Reporting Limit | Preservation and Holding times | Lab
+---|---|---|---|---|---|---|---|
+br | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.008 mg_l | 0.05 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |
+cl | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.03 mg_l | 0.05 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB|
+so4 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.05 mg_l | 0.5 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |
+f | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 0.007 mg_l | 0.05 mg_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |
+no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 5 ug_n_l | x ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |		
+no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 6 ug_n_l | x ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |	
+op | A single 30 mL HDPE bottle | EPA Method 300 | 2022-2023 | 11 ug_n_l | x ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-TTEB |	
