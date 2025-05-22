@@ -8,17 +8,17 @@ Analyte detection limits (dl) are assessed annually by each lab. Detection limit
 Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories. See Wiki page [Chemistry units, names, and data sources](https://github.com/USEPA/SuRGE/wiki/Chemistry-units,-names,-and-data-source) for the official list of analyte names and units to be used in the SuRGE data objects.
 
 ## CIN Table
-See emails from Bill Wright for MDL (1/20/2022) and RL (9/6/2022).
+See emails from Bill Wright for MDL (1/20/2022) and RL (9/6/2022). These values are consistent with manual inspection of standard curves used for 2023 data (2023_ESF-EFWS_NutrientData_Updated05012024_AKB_JB.xlsx)
 
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Reporting limit | Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|---|
--no2<br/><br/>-TNO2 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-04-1-J.  N-(1-naphthyl)ethylenediamine dihydrochloride method	| 2016-2022 | 6 ug_n_l | 20 ug_n_l | 24 hours @ 5oC or 28 days at -20oC | CIN |
--no3<br/><br/>-TNO3 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-04-1-J.  N-(1-naphthyl)ethylenediamine dihydrochloride method	| 2016-2022 | 6 ug_n_l | 20 ug_n_l |24 hours @ 5oC or 28 days at -20oC | CIN |
--no2.3<br/><br/>-TNO2.3 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-04-1-J.  N-(1-naphthyl)ethylenediamine dihydrochloride method	| 2016-2022 | 6 ug_n_l | 20 ug_n_l |24 hours @ 5oC or 28 days at -20oC | CIN |
--nh4<br/><br/>-TNH4 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-06-1-B.  Alkaline phenol-based method. | 2016-2022 | 6 ug_n_l | 20 ug_n_l |24 hours @ 5oC or 28 days at -20oC | CIN |
--op<br/><br/>-TRP in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-115-01-1-B. Molybdate based method | 2016-2022 | 3 ug_p_l | 5 ug_p_l |24 hours @ 5oC or 28 days at -20oC | CIN |
-tp | A single 30 mL HDPE bottle for TP and TN.  Transferred to 10 mL glass screw cap tubes with teflon liners in lab.| Latchat QuikChem Method 10-115-01-4-E.  Offline acid persulfate digest | 2016-2022 | 5 ug_p_l | 5 ug_p_l | 24 hours @ 5oC or 28 days at -20oC | CIN |
-tn | A single 30 mL HDPE bottle for TP and TN.  Transferred to 10 mL glass screw cap tubes with teflon liners in lab. | Latchat QuikChem Method 10-107-04-4-A.  Offline alkaline persulfate digest. | 2016-2022 | 25 ug_n_l | 30 ug_n_l | 24 hours @ 5oC or 28 days at -20oC | CIN |
+-no2<br/><br/>-TNO2 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-04-1-J.  N-(1-naphthyl)ethylenediamine dihydrochloride method	| 2016-2023 | 6 ug_n_l | 20 ug_n_l | 24 hours @ 5oC or 28 days at -20oC | CIN |
+-no3<br/><br/>-TNO3 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-04-1-J.  N-(1-naphthyl)ethylenediamine dihydrochloride method	| 2016-2023 | 6 ug_n_l | 20 ug_n_l |24 hours @ 5oC or 28 days at -20oC | CIN |
+-no2.3<br/><br/>-TNO2.3 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-04-1-J.  N-(1-naphthyl)ethylenediamine dihydrochloride method	| 2016-2023 | 6 ug_n_l | 20 ug_n_l |24 hours @ 5oC or 28 days at -20oC | CIN |
+-nh4<br/><br/>-TNH4 in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-107-06-1-B.  Alkaline phenol-based method. | 2016-2023 | 6 ug_n_l | 20 ug_n_l |24 hours @ 5oC or 28 days at -20oC | CIN |
+-op<br/><br/>-TRP in raw data | A single 30 mL HDPE bottle for TNO2,3, TNH4+, and TRP. Transferred to Lachat tubes in lab | Latchat QuikChem Method 10-115-01-1-B. Molybdate based method | 2016-2023 | 3 ug_p_l | 5 ug_p_l |24 hours @ 5oC or 28 days at -20oC | CIN |
+tp | A single 30 mL HDPE bottle for TP and TN.  Transferred to 10 mL glass screw cap tubes with teflon liners in lab.| Latchat QuikChem Method 10-115-01-4-E.  Offline acid persulfate digest | 2016-2023 | 5 ug_p_l | 5 ug_p_l | 24 hours @ 5oC or 28 days at -20oC | CIN |
+tn | A single 30 mL HDPE bottle for TP and TN.  Transferred to 10 mL glass screw cap tubes with teflon liners in lab. | Latchat QuikChem Method 10-107-04-4-A.  Offline alkaline persulfate digest. | 2016-2023 | 25 ug_n_l | 30 ug_n_l | 24 hours @ 5oC or 28 days at -20oC | CIN |
 
 
 ## ADA Table
