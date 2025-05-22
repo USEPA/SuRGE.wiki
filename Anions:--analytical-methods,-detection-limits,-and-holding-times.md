@@ -24,16 +24,16 @@ op | A single 125 mL HDPE bottle | The Determination of Inorganic Anions Using t
 
 
 ## CIN-Daniels Table
-Method detection limits provided by Mailly Pham [2/9/2022 email]. Reporting limits assumed to be lowest standard in curve (see Daniels_Anions_2021.xls).
+Method detection limits provided by Mailly Pham [2/9/2022 email]. Reporting limits are generally assumed to be lowest standard in curve, unless otherwise indicated. The lowest standards for Br, F, NO2, NO3, and OP used in this analysis (see Daniels_Anions_2021.xls) are much higher than that used by TTEB on the same machine. We will adopt the lowest standard reported by TTEB (see below) or Kit Daniels, whichever is lowest, for these data.
 Analyte | Analyte Container and volume	| Analytical method| Year| Detection limit| Reporting Limit| Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|---|
-br | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.02 mg_l<br />MDL determination on 11/17/2020| 0.4638 mg_l |Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
+br | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.02 mg_l<br />MDL determination on 11/17/2020| 0.05 mg_l |Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
 cl | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.03 mg_l<br />MDL determination on 11/17/2020| 0.4597 mg_l|Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
 so4 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.025 mg_l<br />MDL determination on 11/17/2020| 0.423 mg_l |Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
-f | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.005 mg_l<br />MDL determination on 11/17/2020| 0.4394 mg_l |Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
-no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| 435.3 ug_n_l |Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |		
-no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 4 ug_n_l<br />MDL determination on 11/17/2020| 437.3 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |	
-op | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| 421.3 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |	
+f | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 0.005 mg_l<br />MDL determination on 11/17/2020| 0.05 mg_l |Filtered not acidified. Stored @ 4oC up to 28 days |	CIN-Daniels |
+no2 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| 50 ug_n_l |Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |		
+no3 | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 4 ug_n_l<br />MDL determination on 11/17/2020| 50 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |	
+op | A single 30 mL HDPE bottle | EPA Method 300 | 2021 | 15 ug_n_l<br />MDL determination on 11/17/2020| 50 ug_n_l | Filtered not acidified. Stored @ 4oC up to 28 days | CIN-Daniels |	
 
 
 ## CIN-TTEB Table
