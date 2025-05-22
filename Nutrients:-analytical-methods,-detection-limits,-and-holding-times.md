@@ -28,8 +28,14 @@ tn | A single 30 mL HDPE bottle for TP and TN.  Transferred to 10 mL glass screw
 
 
 ## ADA Table
+Separate results for no2 and no3 only provided in 2021.
+
 2021 ADA data reports a NH4 MDL determination on 6/2/2021. The MDL is reported as 2 or 1.71 ug_l, across the various 2021 data reports. Presumably 2 ug_l is simply rounding up of the 1.71 ug_l value. Using 1.71 ug_l here.
-no2.2 and nh4 MDL was reassessed late in the 2022 season (9/8/2022). Prior to this the MDL was based on the 6/2/2021 determination. Here we adopt the 9/8/2022 results for all 2022 samples.
+  
+no2.3 and nh4 MDL was reassessed late in the 2022 season (9/8/2022). Prior to this the MDL was based on the 6/2/2021 determination. Here we adopt the 9/8/2022 results for all 2022 samples.
+
+no2.3 and nh4 MDL was reassessed late in the 2023 season (8/30/2023). Prior to this the MDL was based on the 9/8/2022 determination. Here we adopt the 8/30/2023 results for all 2023 samples.
+
 Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Reporting limit | Preservation and Holding times | Lab
 ---|---|---|---|---|---|---|---|
 no2.3 | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-107-04-2-A.  K-GCRD-SOP-1151-0 | 2021<br/><br/>including 2020 samples analyzed in 2021 | 10 ug_n_l<br/><br/>MDL determination on 1/5/2021 | 50 ug_n_l |Filtered and acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
@@ -44,3 +50,8 @@ nh4 | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | An
 op | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-115-01-1-A. G-GWERD-SOP-1151-0 | 2022 | 2 ug_p_l<br/><br/>MDL determination on 6/8/2022| 50 ug_p_l | Store cold at @ 4oC up to 48 hours | ADA |
 tp | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-115-01-3-A.  G-GWERD-SOP-1151-0 | 2022 | 10 ug_p_l<br/><br/>MDL determination on 3/9/2022| 100 ug_p_l | Acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
 tn | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis 10-107-04-3-P. G-GWERD-SOP-1151-0 | 2022 | 61 ug_n_l<br/><br/>MDL determination on 3/9/2022 | 100 ug_n_l | Acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
+no2.3 | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-107-04-2-A.  K-GCRD-SOP-1151-0 | 2023 | 35 ug_n_l<br/><br/>MDL determination on 8/30/2023 | 100 ug_n_l |Filtered and acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
+nh4 | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-107-06-1-O. K-GCRD-SOP-1151-0 | 2023 | 27 ug_n_l<br/><br/>MDL determination on 8/30/2023 | 100 ug_n_l | Filtered and acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
+op | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-115-01-1-A. G-GWERD-SOP-1151-0 | 2023 | 2 ug_p_l<br/><br/>MDL determination on 8/1/2023, same results as 6/8/2022 determination| 50 ug_p_l | Store cold at @ 4oC up to 48 hours | ADA |
+tp | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis Method 10-115-01-3-A.  G-GWERD-SOP-1151-0 | 2023 | 29 ug_p_l<br/><br/>MDL determination on 4/13/2023| 100 ug_p_l | Acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
+tn | A single 125 mL HDPE bottle.  Transferred to Lachet tubes in the lab. | Analysis Using Lachat Flow Injection Analyzers Analysis 10-107-04-3-P. G-GWERD-SOP-1151-0 | 2023 | 30 ug_n_l<br/><br/>MDL determination on 4/13/2023 | 100 ug_n_l | Acidified to pH of <2 with H2SO4 store cold at @ 4oC up to 28 days | ADA |
