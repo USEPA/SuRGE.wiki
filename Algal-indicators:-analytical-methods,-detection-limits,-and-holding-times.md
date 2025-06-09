@@ -1,10 +1,13 @@
 ## Background
 * Region 10 collected samples for chlorophyll a (chla) analysis.  All samples were extracted in CIN.  Analysis of the extract was conducted at CIN or BSA contract laboratory.
-* Beginning in 2020, an additional sample was collected for phycocyanin.  All chla and phycocyanin samples collected >=2020 are analyzed at ORD's Gulf Breeze Laboratory.
+* Beginning in 2020, an additional sample was collected for phycocyanin.  All chla and phycocyanin samples collected >=2020 are analyzed at ORD's Narragansett Laboratory.
+* Beginning in 2020, a sample was collected for microcystin and analyzed ORD's Narragansett Laboratory.
 
 
 ## Detection Limits
 Analyte detection limits are difficult to pin down because they are dependent upon the volume of water that was passed through the filter.  CIN has established a minimum detection limit of 9 ug_l of chla in the raw extract (not in the sample water).  readChlorophyllR10_2018.R includes code to flag any sample with < 9 ug_l of chla in the raw extract.  We do not have sufficient data to identify detection limit violations from other laboratories.
+
+See email from Jeff Hollister on 6/9/2025 for microcystin reporting and detection limits.
 
 ## Analyte Names and Units
 Please note that the analyte names and units used below are consistent with the SuRGE chemistry data objects, but may differ from those in the data files provided by the laboratories.  See Wiki page [Chemistry units, names, and data sources](https://github.com/USEPA/SuRGE/wiki/Chemistry-units,-names,-and-data-source) for the official list of analyte names and units to be used in the SuRGE data objects.
