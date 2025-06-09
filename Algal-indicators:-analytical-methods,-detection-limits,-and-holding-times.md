@@ -11,8 +11,9 @@ Please note that the analyte names and units used below are consistent with the 
 
 
 ## Table
-Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Preservation and Holding times | Lab
----|---|---|---|---|---|---|
-chla |	Water collected in opaque 1L HDPE bottle.  Filtrate collected on Glass Fiber filter within 24 hours and wrapped in foil. | ORD SOP: J-WECD-WMB-SOP-1942-0.  Acetone extraction. | 2018 | 9 ug/L in extract | Filter is stable at -80 oC for 60 days.  Filtrate stable for 11 months at -80 oC. | CIN |
-chla |	Water collected in opaque 1L HDPE bottle.  Filtrate collected on Glass Fiber filter within 24 hours and wrapped in foil. | ORD SOP: J-ACESD-MAB-SOP-1425-0.  Acetone extraction. | >= 2020 | not reported | not reported | NAR |
-phycocyanin |	Water collected in opaque 1L HDPE bottle.  Filtrate collected on Glass Fiber filter within 24 hours and wrapped in foil. | ORD SOP: J-ACESD-MAB-SOP-1425-0.  Acetone extraction. | >= 2020 | not reported | not reported | NAR |
+Analyte | Analyte Container and volume	| Analytical method	| Year| Detection limit	| Reporting limit | Preservation and Holding times | Lab
+---|---|---|---|---|---|---|---|
+chla |	Water collected in opaque 1L HDPE bottle.  Filtrate collected on Glass Fiber filter within 24 hours and wrapped in foil. | ORD SOP: J-WECD-WMB-SOP-1942-0.  Acetone extraction. | 2018 | 9 ug/L in extract | not reported | Filter is stable at -80 oC for 60 days.  Filtrate stable for 11 months at -80 oC. | CIN |
+chla |	Water collected in opaque 1L HDPE bottle.  Filtrate collected on Glass Fiber filter within 24 hours and wrapped in foil. | ORD SOP: J-ACESD-MAB-SOP-1425-0.  Acetone extraction. | >= 2020 | not reported | not reported | 60 days @ -20C | NAR |
+phycocyanin |	Water collected in opaque 1L HDPE bottle.  Filtrate collected on Glass Fiber filter within 24 hours and wrapped in foil. | ORD SOP: J-ACESD-MAB-SOP-1425-0.  Acetone extraction. | >= 2020 | not reported | not reported | not reported | NAR |
+microcystin | 30 mL glass bottle | ELISA | >= 2020 | 0.1 ug/L | 0.15 ug/L | freeze @ -20C | NAR
